@@ -1,0 +1,11 @@
+Create a new repository on GitHub named activity_imagemap. Within it, create a new file named index.html and a subdirectory named media. Download the image provided by your instructor for this assignment and save it to the media subdirectory. 
+
+Add the following elements to index.html:
+
+A heading 1 with the assignment name
+A paragraph with your name
+A paragraph with the date
+An image using the image you downloaded
+Choose different parts of the image to create three different mappings. You should have all three shapes: rectangle, circle, and polygon. Use any external sources you like to create appropriate links for your mappings. Push all changes to your repository with appropriate comments.
+
+Your submission must contain the link to your GitHub repository as a text entry. 
